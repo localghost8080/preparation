@@ -1,0 +1,34 @@
+@startgantt
+title 90-Day Interview Preparation Plan (Parallel Streams)
+
+printscale daily zoom 1.2
+project starts 2026-01-01
+saturday are closed
+sunday are closed
+
+' =========================
+' STREAM A — THEORY (FORCED STAIRCASE)
+' =========================
+
+[Java & OO Refresh] lasts 10 days
+then [GoF Patterns (Core)] lasts 5 days
+then [Microservices & Integration Patterns] lasts 5 days
+then [DDD (Applied & Deep)] lasts 10 days
+then [Messaging (Kafka / SQS / SNS)] lasts 5 days
+then [SaaS & Multi-X Architecture] lasts 5 days
+then [Kubernetes (Architecture & Runtime)] lasts 10 days
+then [Helm (Release & Env Mgmt)] lasts 5 days
+then [API Design] lasts 5 days
+then [Datastores & Scaling] lasts 5 days
+then [Non-Functional Architecture] lasts 5 days
+then [Performance, Sizing & Cost Intuition] lasts 5 days
+
+' =========================
+' STREAM B — HANDS-ON (PARALLEL, DATE-BASED)
+' =========================
+
+[Java Coding Practice] starts 2026-01-01 and lasts 65 days
+[System Design Drills] starts 2026-01-15 and lasts 45 days
+[K8s + SaaS-Aware System Design] starts 2026-02-10 and lasts 30 days
+
+@endgantt
